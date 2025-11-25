@@ -6,6 +6,7 @@ A new Flutter project.
 
 This project is a starting point for a Flutter application.
 
+
 Nama Aplikasi : Fotocopy Barokah App
 
 Deskripsi Aplikasi : Sebuah aplikasi yang dibuat untuk melayani pelanggan yang ingin mencetak dokumen/foto/undangan dengan lebih cepat. alikasi ini dirancang berdasarkan masalah yang timbul dari customer yang ingin mencetak dokumen/foto, yaitu kelalaian dalam hal yang berkaitan dengan hal yang ingin dicetak seperti tidak mengetahui ukuran pasti, informasi spesifik yang ingin diubah/ditambah dalam dokumen/undangan, dan lain lain.
@@ -29,7 +30,6 @@ Worksheet 1-9 :
 Low Fideity Prototype : ![alt text](<Worksheet Rekayasa Interaksi/Worksheet 9.jpg>)
 
 Backlog : 
-
 ______________________________________________________________________________________
 Aplikasi Fotocopy Barokah
 ______________________________________________________________________________________
@@ -40,7 +40,7 @@ ________________________________________________________________________________
 Scrum Master          | -                   | -                    | -
 ______________________________________________________________________________________
 Tim Pengembangan      | Rifqi Hega Adeva    | Rifqi Hega Adeva     | Rifqi Hega Adeva
-
+______________________________________________________________________________________
 
 A few resources to get you started if this is your first Flutter project:
 
